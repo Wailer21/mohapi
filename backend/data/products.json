@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Latte",
+    "category": "Beverages",
+    "price": 3.5,
+    "stock": 54
+  },
+  {
+    "id": 2,
+    "name": "Espresso",
+    "category": "Beverages",
+    "price": 2.5,
+    "stock": 18
+  },
+  {
+    "id": 3,
+    "name": "Cappuccino",
+    "category": "Beverages",
+    "price": 15,
+    "stock": 10
+  },
+  {
+    "id": 4,
+    "name": "Blueberry Muffin",
+    "category": "Bakery",
+    "price": 2.2,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "name": "Bagel",
+    "category": "Bakery",
+    "price": 1.8,
+    "stock": 26
+  },
+  {
+    "id": 6,
+    "name": "juice (orange)",
+    "category": "Beverages",
+    "price": 25,
+    "stock": 11
+  },
+  {
+    "id": 7,
+    "name": "Chicken & mayo sandwich",
+    "category": "Snacks",
+    "price": 35.5,
+    "stock": 11
+  },
+  {
+    "id": 8,
+    "name": "Donut",
+    "category": "Bakery",
+    "price": 12,
+    "stock": 98
+  },
+  {
+    "id": 9,
+    "name": "Buns (6 pack)",
+    "category": "Bakery",
+    "price": 12,
+    "stock": 123
+  },
+  {
+    "id": 10,
+    "name": "Chips Pack(Small pack of salted chips)",
+    "category": "Snacks",
+    "price": 22,
+    "stock": 156
+  }
+]

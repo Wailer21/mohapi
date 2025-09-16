@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"Latte","category":"Beverages","price":3.50,"stock":24},
+  {"id":2,"name":"Espresso","category":"Beverages","price":2.50,"stock":18},
+  {"id":3,"name":"Cappuccino","category":"Beverages","price":3.80,"stock":20},
+  {"id":4,"name":"Blueberry Muffin","category":"Bakery","price":2.20,"stock":30},
+  {"id":5,"name":"Bagel","category":"Bakery","price":1.80,"stock":26}
+]

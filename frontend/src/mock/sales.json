@@ -1,0 +1,4 @@
+[
+  {"id":1,"productId":1,"productName":"Latte","qty":2,"price":3.5,"total":7.0,"date":"2025-08-28"},
+  {"id":2,"productId":4,"productName":"Blueberry Muffin","qty":3,"price":2.2,"total":6.6,"date":"2025-08-29"}
+]
